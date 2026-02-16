@@ -1,0 +1,73 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.fondoimg{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+}
+.conteiner-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    flex-direction: column;
+    height: 100vh;
+
+}
+
+.text-res{
+    width: 60%;
+    height: 70%;
+    border: 1px solid black;
+    padding: 20px 20px 85px;
+    z-index: 10;
+    border-radius: 10%;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    color: white;
+}
+
+.formulario{
+    width: 100%;
+    text-align: center;
+    height: 80px;
+    z-index: 10;
+}
+.input-{
+    width: 40%;
+    border-radius: 10%;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    /* box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); */
+    color: white;
+    height: 40px;
+    position: relative;
+    top: -65px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 15.3);
+    padding-left: 25px;
+
+}
+.boton{
+    border-radius: 35px;
+    height: 40px;
+    width: 40px;
+    position: relative;
+    bottom: 60px;
+    font-size: 25px;
+    cursor: pointer;
+    background: hwb(0deg 0% 100% / 45%);
+    color: white;
+}
+.boton:hover{
+    color: rgb(54, 48, 110);
+}
